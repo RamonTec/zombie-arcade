@@ -1,0 +1,3 @@
+export const GAME_PROMOTS = {
+  INITIAL_STORY: 'INITIAL_STORY',
+}
